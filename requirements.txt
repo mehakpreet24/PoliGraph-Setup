@@ -1,0 +1,14 @@
+playwright
+spacy
+beautifulsoup4
+langdetect
+requests_cache
+lxml
+torch
+regex
+anytree
+unidecode
+spacy-transformers
+setfit
+huggingface_hub==0.23.5
+gdown
